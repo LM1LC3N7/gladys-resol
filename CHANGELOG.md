@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of RESOL (with its trademark notice)
@@ -40,6 +42,7 @@ the notes of the version's GitHub Release.
 - Refused credentials kept as a final stop; test button; stale VBus packets
   no longer published.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-resol/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-resol/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-resol/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-resol/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-resol/releases/tag/v0.1.1
