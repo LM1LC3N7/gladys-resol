@@ -114,6 +114,7 @@
   product is known only after the first request.
 - **Reading interval**: 60 s by default, 60 to 900 s (hass-Deltasol-KM2:
   minimum 60 s).
+- Logo (2026-12-09): official, the logo declared by resol.de (images/RESOL_Logo_de.png, same as the site header); no brand rules, legal notice (en/impressum) has no logo clause; owner RESOL GmbH read in the footer of resol.de.
 
 ## Next patch
 

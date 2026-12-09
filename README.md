@@ -39,3 +39,5 @@ system.
 Apache-2.0 (see `LICENSE`). Requests ported from
 [hass-Deltasol-KM2](https://github.com/dm82m/hass-Deltasol-KM2) (MIT); see
 `THIRD_PARTY_NOTICES.md`.
+
+RESOL and its logo are trademarks of RESOL GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by RESOL GmbH.

@@ -148,3 +148,5 @@ simple sur votre réseau, comme l'interface web de l'appareil.
 - Aucune commande (lecture seule).
 - Les noms des valeurs sont ceux du VSF de l'appareil : ni traduits ni
   devinés.
+
+RESOL et son logo sont des marques de RESOL GmbH. Cette intégration est non officielle, sans lien avec RESOL GmbH ni approuvée par RESOL GmbH.

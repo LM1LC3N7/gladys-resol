@@ -138,3 +138,5 @@ interface of the device.
 - No command (read-only).
 - The names of the values are those of the VSF of the device: neither
   translated nor guessed.
+
+RESOL and its logo are trademarks of RESOL GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by RESOL GmbH.
